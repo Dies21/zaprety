@@ -1,0 +1,6 @@
+*.gz binary
+*.ico binary
+*.json -text
+*.html -text
+*.txt -text
+*.bat -text
