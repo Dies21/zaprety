@@ -1,1 +1,1 @@
-{"v":6,"date":"2026-12-25","note":"Оптимизация: больше кадров, без рывков. Починены мышка, колёсико, таро и серьги","man":"7a568d5cf4deb3cc9f7bc9eefd91e74a8a79458a","sig":"5h0eeL8tyHofwAy0uAalalcZwo380pLqVSYYNozbjTTUx3Fj8dwMjSclEYcPyv5SqesJYn8Pb4JpoMmQ/NEECw=="}
+{"v":7,"date":"2026-12-25","note":"Починена утечка памяти: игра занимает на гигабайт с лишним меньше и не разбухает от карты к карте","man":"b56674d3bd443c99d017907368cbcbf0119be193","sig":"jv1Aq9/ctDVJUzQbsQSMDwUwO8rkjAQbKKXaKfwNn+ihjqntpKKj8vY2BbSjjeFL69srI9EPbriXHV3z2mkkDQ=="}
