@@ -1,1 +1,1 @@
-{"v":9,"date":"2026-12-26","note":"Починено зависание, когда играешь с кентами. Игра ест меньше памяти, а кент заходит без рывка","man":"4e833b0b60802c4f134ddb6e89e0bdd8848541c5","sig":"mdWHIV79dmF8MzOTsWFcUxvzgJYXk7fS67IVZl2wzDrluDX+a81VI0j0RAYonI6N7xl2chNMB6dmsTHUaWI7AA=="}
+{"v":10,"date":"2026-12-26","note":"Память больше не копится от карты к карте, а случайная ошибка не вешает игру намертво","man":"e6e6fcb21cf9250355f18112db43aefff1c86c4f","sig":"imcHltsjdhTE+9VgOAXkFUZ6vMAolAgPcUPdsf1lV9zMujrc9+oz33KpHEM8ks73ErqdnCbsGEdwo+6d26GRCg=="}
